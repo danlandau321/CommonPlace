@@ -50,13 +50,21 @@ cd CommonPlace
 swift build -c release
 
 # Create app bundle
-mkdir -p CommonPlace.app/Contents/MacOS
+mkdir -p CommonPlace.app/Contents/MacOS CommonPlace.app/Contents/Resources
 cp .build/release/CommonPlace CommonPlace.app/Contents/MacOS/
 chmod +x CommonPlace.app/Contents/MacOS/CommonPlace
 
-# Copy Info.plist (if you have one in the repo)
-# Then open the app
+# Add the app settings and icon, then sign and open the app
+cp Info.plist CommonPlace.app/Contents/
+cp Resources/AppIcon.icns CommonPlace.app/Contents/Resources/
+codesign --force --sign - CommonPlace.app
 open CommonPlace.app
+```
+
+The icon is drawn by `create_icon.swift`. To change it, edit that file and run:
+
+```bash
+swift create_icon.swift
 ```
 
 ## 💻 Requirements
