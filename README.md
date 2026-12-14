@@ -31,15 +31,17 @@ CommonPlace follows your password manager's lead - when it automatically clears 
 
 ## 🚀 Installation
 
-### Option 1: Download Pre-built App (Easy)
+### Option 1: Download the app (easy)
 
-1. **[Download CommonPlace v1.0 from Google Drive](https://drive.google.com/drive/folders/1yAO0cFg-Nwyq6bPWFI4sHbo-Ev-KoG15)** 📥
-2. Extract the ZIP and read the included `INSTALL.md` guide
-3. Move `CommonPlace.app` to your Applications folder
-4. Right-click → Open (first time only, to bypass security warning)
-5. Look for the clipboard icon in your menu bar!
+1. Click here to download: **[CommonPlace for Mac](https://github.com/danlandau321/CommonPlace/releases/latest/download/CommonPlace-Mac.zip)**. It works on both Apple Silicon and Intel Macs.
+2. Open your **Downloads** folder and double-click **CommonPlace-Mac.zip**. The **CommonPlace** app appears.
+3. Drag **CommonPlace** into your **Applications** folder, then double-click it. A message says it cannot be opened. Click **Done**.
+4. Click the Apple menu at the top left of the screen, then **System Settings**, then **Privacy & Security**. Scroll down and click **Open Anyway**. Type your Mac password if asked.
+5. Look for the clipboard icon in your menu bar.
 
-### Option 2: Build from Source (Recommended)
+You only do steps 3 and 4 the first time. The message appears because I haven't paid Apple to register as a developer, not because anything is wrong.
+
+### Option 2: Build from source
 
 ```bash
 # Clone the repository

@@ -19,7 +19,7 @@ CommonPlace is a lightweight clipboard manager that:
 ## System Requirements
 
 - macOS 13.0 (Ventura) or later
-- Apple Silicon (M1/M2/M3) or Intel Mac
+- Apple Silicon or Intel Mac
 
 ---
 
@@ -27,7 +27,7 @@ CommonPlace is a lightweight clipboard manager that:
 
 ### Step 1: Extract the App
 
-1. Unzip the `CommonPlace.zip` file
+1. Download [CommonPlace-Mac.zip](https://github.com/danlandau321/CommonPlace/releases/latest/download/CommonPlace-Mac.zip) and double-click it
 2. You'll see `CommonPlace.app`
 
 ### Step 2: Move to Applications (Recommended)
@@ -39,16 +39,11 @@ Drag `CommonPlace.app` to your `/Applications` folder.
 1. **Double-click** `CommonPlace.app` to launch it
 2. You may see a security warning: *"CommonPlace cannot be opened because it is from an unidentified developer"*
 
-   **To bypass this warning:**
-   - Right-click (or Control-click) on `CommonPlace.app`
-   - Select **"Open"** from the menu
-   - Click **"Open"** in the dialog that appears
-   - This only needs to be done once!
-
-   **Alternative method:**
+   **To get past this warning (first time only):**
+   - Click **"Done"** on the warning
    - Go to **System Settings** → **Privacy & Security**
    - Scroll down and click **"Open Anyway"** next to the CommonPlace message
-   - Click **"Open"** to confirm
+   - Type your Mac password if asked
 
 3. Once launched, look for the **clipboard icon** in your menu bar (top-right corner)
 
@@ -155,8 +150,7 @@ This usually happens if the app was modified during download. Try:
 
 ### Security warning keeps appearing
 
-- Make sure you right-clicked and selected "Open" (not just double-clicked)
-- Or use System Settings → Privacy & Security → "Open Anyway"
+- Use System Settings → Privacy & Security → "Open Anyway"
 
 ---
 
@@ -173,14 +167,14 @@ To remove CommonPlace:
 
 ## Support & Feedback
 
-If you encounter any issues or have suggestions, please reach out to your IT team or the person who shared this app with you.
+If you encounter any issues or have suggestions, please [open an issue on GitHub](https://github.com/danlandau321/CommonPlace/issues).
 
 ---
 
 ## Version Information
 
 **Version:** 1.0
-**Build Date:** 2024
+**Build Date:** December 2026
 **macOS Requirement:** 13.0+
 
 ---
